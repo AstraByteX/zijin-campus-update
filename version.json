@@ -4,7 +4,7 @@
   "versionCode": 3,
   "date": "2026-12-24",
   "size": 14837321,
-  "sha256": "e0ad4ac8200c459054b8bd50b950f1a1b7ceb9e514b81b315a72d1c600c65a7d",
+  "sha256": "9def579513dd43e3d45c1afd9b7cc2ad8b7302398f7196e959b22f2e9db948b6",
   "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.1.2-arm64.apk",
   "notes": [
     "新增教务真实数据同步：成绩、课表、考试一键拉取并解析入库",
