@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "version": "0.1.0",
-  "versionCode": 1,
+  "version": "0.1.1",
+  "versionCode": 2,
   "date": "2026-12-24",
-  "size": 14538192,
-  "sha256": "da19976ac61ad40064563a8fa6c7c059db51c3be18803c58305169b3686beb9f",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.1.0-arm64.apk",
+  "size": 14571476,
+  "sha256": "b10fe25041b7315b2ae49e35f6963558b44181963d561efcc48aebad12017a67",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.1.1-arm64.apk",
   "notes": [
-    "首个内测版本",
-    "教务登录改用 WebView 桥，验证码可显示",
-    "VPN 门户与校外教务入口连通"
+    "新增应用内自动更新：启动静默检查新版本，弹窗展示更新内容，下载后校验 SHA-256 再调起安装",
+    "设置页可手动检查更新与关闭自动检查",
+    "教务 WebView 桥与门户校外入口继续可用"
   ],
   "minSupportedVersionCode": 1
 }
