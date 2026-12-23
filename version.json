@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "version": "0.1.0",
+  "versionCode": 1,
+  "date": "2026-12-24",
+  "size": 14538192,
+  "sha256": "da19976ac61ad40064563a8fa6c7c059db51c3be18803c58305169b3686beb9f",
+  "apk_url": "https://example.com/zijin/apk/zijin-campus-0.1.0-arm64.apk",
+  "notes": [
+    "首个内测版本",
+    "教务登录改用 WebView 桥，验证码可显示",
+    "VPN 门户与教务校外入口连通"
+  ],
+  "minSupportedVersionCode": 1
+}
