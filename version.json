@@ -1,18 +1,14 @@
 {
   "schema": 1,
-  "version": "0.2.0",
-  "versionCode": 4,
+  "version": "0.2.1",
+  "versionCode": 5,
   "date": "2026-12-24",
-  "size": 14919245,
-  "sha256": "6ddc3ecc4db7b61a6cdc1fa5d406035d279180c1eee0196500dc345777a3005c",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.2.0-arm64.apk",
+  "size": 19117001,
+  "sha256": "0b504c625997eaa2cfc13fb4e938f3ef7439167f3ae18a0b64077ef2a61ebe67",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.2.1-arm64.apk",
   "notes": [
-    "修复教务数据解析：考试地点/周次/星期/时间段完整读取",
-    "成绩与课程按学年学期分别归类",
-    "绩点趋势与学期列表同源",
-    "界面按 Material3 重构（液态玻璃改为可选主题，默认标准 M3）",
-    "备份不再导出账号密码",
-    "多学期课表切换"
+    "新增 A8 实验系统完整能力：登录/实验课程/报告提交/实验成绩/安全考试/开放预约/实验评价",
+    "我的页新增实验系统入口"
   ],
   "minSupportedVersionCode": 1
 }
