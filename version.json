@@ -1,15 +1,16 @@
 {
   "schema": 1,
-  "version": "0.7.1",
-  "versionCode": 17,
+  "version": "0.7.2",
+  "versionCode": 18,
   "date": "2026-12-24",
-  "size": 15774797,
-  "sha256": "b9c34446cbdf7f819dc438f061fcc5781e199080d5e0ce5b8e805a38de310a27",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.7.1-arm64.apk",
+  "size": 15791181,
+  "sha256": "94babf36f02e3cb2557c0020bb515f6a4fe918edcee94ef1cdc27af638240199",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.7.2-arm64.apk",
   "notes": [
-    "新增「教学评估 · 一键评教」：复用已登录的教务会话，读取待评问卷，可选评价倾向（A 为主 / B 为主）与统一评语，二次确认后逐门提交，支持中途停止并复查结果",
-    "修复课表页在周视图 / 课程列表 / 考试之间切换时旧分段残留或重叠响应的问题",
-    "修复分段标签选中配色滞留、点击误中上一项的问题"
+    "修复 AI 助手输入条位置：上下文提示移到输入条上方，输入条紧贴页面底部与键盘顶部，不再悬在半空",
+    "修复 AI 端点配置（Base URL、API Key、模型名、温度、系统提示）输入时光标跳回最前、字符被异步回写覆盖的问题",
+    "修复「我的 → 默认开学日期」「成绩 → 毕业要求总学分」输入光标跳动，完成度即时刷新",
+    "全工程输入框排查：其余输入框确认不受异步回写影响，AI 配置保存不再裁剪首尾空格"
   ],
   "minSupportedVersionCode": 1
 }
