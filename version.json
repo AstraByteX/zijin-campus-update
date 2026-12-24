@@ -1,14 +1,18 @@
 {
   "schema": 1,
-  "version": "0.2.1",
-  "versionCode": 5,
+  "version": "0.2.2",
+  "versionCode": 6,
   "date": "2026-12-24",
-  "size": 19117001,
-  "sha256": "0b504c625997eaa2cfc13fb4e938f3ef7439167f3ae18a0b64077ef2a61ebe67",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.2.1-arm64.apk",
+  "size": 32562025,
+  "sha256": "4781c7a8e0a7f143dc4841959eff62d2abbbaa8cb39679ab43f557edbd4f15ec",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.2.2-arm64.apk",
   "notes": [
-    "新增 A8 实验系统完整能力：登录/实验课程/报告提交/实验成绩/安全考试/开放预约/实验评价",
-    "我的页新增实验系统入口"
+    "新增 7 款可选展示字体（默认/马善政楷书/龙藏手写/志莽行书/刘建毛草/站酷小薇/站酷快乐体），每款带行高与字距补偿，只换标题不挤正文",
+    "修复我的页头部卡片内容重叠与卡片塌陷问题，重做紫金流光极光背景并新增缓慢极光呼吸层",
+    "新增启动页氛围开场与主界面入场过渡，升级标签页与二级页转场节奏、底栏半透明玻璃与选中缩放",
+    "我的页新增学习数据概览（成绩/绩点/考试与待办/选课库/教材）与字体选择卡",
+    "修复成绩页学分绩点明细把学年 2024 误显示为学位绩点/加权学分学位绩点的问题，并自动清洗旧缓存",
+    "备份新增同步字体选择"
   ],
   "minSupportedVersionCode": 1
 }
