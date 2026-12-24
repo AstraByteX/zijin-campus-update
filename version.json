@@ -1,16 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.2",
-  "versionCode": 3,
+  "version": "0.2.0",
+  "versionCode": 4,
   "date": "2026-12-24",
-  "size": 14837321,
-  "sha256": "9def579513dd43e3d45c1afd9b7cc2ad8b7302398f7196e959b22f2e9db948b6",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.1.2-arm64.apk",
+  "size": 14919245,
+  "sha256": "6ddc3ecc4db7b61a6cdc1fa5d406035d279180c1eee0196500dc345777a3005c",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.2.0-arm64.apk",
   "notes": [
-    "新增教务真实数据同步：成绩、课表、考试一键拉取并解析入库",
-    "新增成绩中心：GPA 总览、多学期趋势、不及格专页、课程画像、GPA 模拟器与学分完成度",
-    "新增桌面小组件（今日课表、待办与考试）与上课、截止、考试提醒",
-    "新增 AI 助手（可自配 OpenAI 兼容端点，携带本机课表/成绩/待办摘要）"
+    "修复教务数据解析：考试地点/周次/星期/时间段完整读取",
+    "成绩与课程按学年学期分别归类",
+    "绩点趋势与学期列表同源",
+    "界面按 Material3 重构（液态玻璃改为可选主题，默认标准 M3）",
+    "备份不再导出账号密码",
+    "多学期课表切换"
   ],
   "minSupportedVersionCode": 1
 }
