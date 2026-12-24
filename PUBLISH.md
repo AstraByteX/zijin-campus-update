@@ -33,7 +33,21 @@ python release/make_manifest.py 0.7.2 18 "dist/紫金校园通-0.7.2.apk" \
 仓库：`AstraByteX/zijin-campus-update`，Public，Pages 源为 `main` 分支 `/` 根目录。
 每次发版需要更新两处：`version.json` 与 `apk/zijin-campus-<ver>-arm64.apk`。
 
-**方式 A：git push（网络能访问 github.com 时）**
+**方式 A（默认，0.8.0 起固定用这个）：一键脚本 `publish.py`**
+
+```bash
+cd ZijinCampus
+python release/publish.py 0.8.0 19 "dist/紫金校园通-0.8.0.apk" --notes "改动1；改动2"
+```
+
+`publish.py` 按 0.8.0 手动验证过的顺序一次做完：`make_manifest` 生成清单 → 复制 APK 到 `release/apk/` →
+`git add` + `git commit` → `git push origin main` → 轮询 GitHub Pages 直到线上 `version.json` 与 APK 的
+size / sha256 与清单完全一致。全部通过打印 `OK 线上 …` 并退出 0；超时或网络不通会打印原因并以非 0 退出（回退方式 B）。
+`--skip-verify` 可只发不等，`--timeout` 可调等待秒数（默认 420）。
+
+> 只要本机 `git` 能直连 github（`git ls-remote origin` 能返回）就走这条，**不要再手工网页上传**。
+
+**方式 A′：手动 git push（脚本不可用时的等价步骤）**
 
 ```bash
 cd ZijinCampus/release
@@ -42,7 +56,7 @@ git commit -m "release: <ver> (code <n>) - <摘要>"
 git push origin main
 ```
 
-**方式 B：GitHub 网页上传（git / 代理不通时，已在 0.7.1、0.7.2 用过）**
+**方式 B：GitHub 网页上传（仅当本机完全连不上 github 时兜底，0.7.1、0.7.2 用过）**
 
 1. 浏览器登录 GitHub，打开 `https://github.com/AstraByteX/zijin-campus-update/upload/main/apk` 上传 APK（提交到 `main`，提交说明如 `release: apk <ver> (code <n>, arm64)`）。
 2. 打开 `https://github.com/AstraByteX/zijin-campus-update/upload/main` 上传 `version.json`（提交说明如 `release: manifest <ver> (code <n>)`）。
@@ -90,11 +104,8 @@ curl -sI https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-<ver>
 - [ ] 改 `app/build.gradle.kts` 的 `versionCode`（+1）与 `versionName`
 - [ ] 构建 release：`gradle --no-daemon assembleRelease`，复制到 `dist/紫金校园通-<ver>.apk`
 - [ ] 验签：`apksigner verify --print-certs dist/紫金校园通-<ver>.apk`（证书 SHA-256 应为 `8504618b…9267d`）
-- [ ] `python release/make_manifest.py <ver> <code> dist/紫金校园通-<ver>.apk --base-url https://astrabytex.github.io/zijin-campus-update/ --notes "..."`
-- [ ] 本地提交：`cd release && git add version.json apk/zijin-campus-<ver>-arm64.apk && git commit`
-- [ ] 上传 `apk/zijin-campus-<ver>-arm64.apk` 与 `version.json` 到 `main`（git push / 网页上传 / API）
-- [ ] 若用网页上传：核对远端文件树与本地 `git rev-parse HEAD^{tree}` 一致后，把本地分支对齐（`git fetch origin && git reset --soft origin/main`）
-- [ ] 核对线上清单（`version` / `versionCode` / `size` / `sha256`）与 Pages 上 APK 的 `Content-Length`
+- [ ] **一条命令发布**：`python release/publish.py <ver> <code> dist/紫金校园通-<ver>.apk --notes "..."`（内部已含 make_manifest + commit + push + 线上校验）
+- [ ] 看到 `OK 线上 <ver> …` 即发布完成；若脚本报推送失败，再走 PUBLISH.md 方式 B 网页上传，并按第 2 节对齐本地
 - [ ] 装旧版手机点「检查更新」，确认能弹「发现新版本」并走完安装（`versionCode` 必须大于旧版）
 
 ## 5. 注意事项
