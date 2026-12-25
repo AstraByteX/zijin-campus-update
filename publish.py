@@ -105,11 +105,18 @@ def main():
     else:
         print("版本文件无变化，跳过提交")
 
-    # 3) 推送
-    push = subprocess.run(["git", "push", "origin", "main"], cwd=HERE, capture_output=True, text=True, encoding="utf-8")
-    if push.returncode != 0:
-        print(push.stdout + push.stderr)
-        print("\n推送失败：github 不可达时请走 PUBLISH.md 的「方式 B：网页上传」。")
+    # 3) 推送（代理隧道偶发 502，自动重试）
+    ok = False
+    for attempt in range(1, 9):
+        push = subprocess.run(["git", "push", "origin", "main"], cwd=HERE, capture_output=True, text=True, encoding="utf-8")
+        if push.returncode == 0:
+            ok = True
+            break
+        tail = (push.stdout + push.stderr).strip().splitlines()
+        print(f"  push 第 {attempt} 次失败: {tail[-1] if tail else '未知错误'}，6 秒后重试…")
+        time.sleep(6)
+    if not ok:
+        print("\n推送失败（已重试 8 次）：github 不可达时请走 PUBLISH.md 的「方式 B：网页上传」。")
         sys.exit(1)
     print("已推送 origin/main")
 
