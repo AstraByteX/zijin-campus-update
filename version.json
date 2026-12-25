@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "0.8.1",
-  "versionCode": 20,
+  "version": "0.8.2",
+  "versionCode": 21,
   "date": "2026-12-25",
-  "size": 15807561,
-  "sha256": "5c89299ae9933d7816c88db7b864cc9501887531175a65c5ba17f92d7dda5776",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.8.1-arm64.apk",
+  "size": 15807565,
+  "sha256": "b53d92d56ff89c52b9926d1a7f4d526d2e78efd37b84cd78bb84ff12a53035ba",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.8.2-arm64.apk",
   "notes": [
-    "教务连接成功后自动同步全部数据，不用再手动点「同步教务数据」",
-    "连接成功会提示「正在自动同步数据…」并展示同步结果",
-    "已有未过期缓存时连接成功也会强制刷新一次",
-    "修复连接成功后同步结果不立即出现的问题"
+    "进入主页面并联网时自动与更新仓库校准，有新版本才弹窗询问是否更新",
+    "没有新版本、离线或检查失败时不再打扰",
+    "离线时等网络恢复后静默校准一次",
+    "更新弹窗简化为「暂不更新 / 立即更新」，不再永久跳过某个版本"
   ],
   "minSupportedVersionCode": 1
 }
