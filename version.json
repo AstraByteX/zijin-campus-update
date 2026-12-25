@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "0.8.2",
-  "versionCode": 21,
+  "version": "0.8.3",
+  "versionCode": 22,
   "date": "2026-12-25",
   "size": 15807565,
-  "sha256": "b53d92d56ff89c52b9926d1a7f4d526d2e78efd37b84cd78bb84ff12a53035ba",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.8.2-arm64.apk",
+  "sha256": "10cd1ff131a9c5d9ea4bf285efa60004c62b3fa787bc2f3c4657ce701e1ec150",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.8.3-arm64.apk",
   "notes": [
-    "进入主页面并联网时自动与更新仓库校准，有新版本才弹窗询问是否更新",
-    "没有新版本、离线或检查失败时不再打扰",
-    "离线时等网络恢复后静默校准一次",
-    "更新弹窗简化为「暂不更新 / 立即更新」，不再永久跳过某个版本"
+    "同步数据时发现本学期还有未完成的教学评估，会自动弹窗提示",
+    "点「去教学评估」直接进入一键评教页，评完就能查本学期成绩",
+    "覆盖手动同步、连接教务后自动同步、启动自动刷新三种时机",
+    "无待评教或检测失败时不会误弹"
   ],
   "minSupportedVersionCode": 1
 }
