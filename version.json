@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "0.9.0",
-  "versionCode": 23,
+  "version": "0.9.1",
+  "versionCode": 24,
   "date": "2026-12-25",
-  "size": 20555875,
-  "sha256": "afca2cd28bff41f8bfaf24369d8cc249cb885d348b21b6fc55dad425f219d49e",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.9.0-arm64.apk",
+  "size": 20959941,
+  "sha256": "251577b5d1b9097b980f3c8de333304445e1410e44bf8b5408f010c218c64138",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.9.1-arm64.apk",
   "notes": [
-    "启动后自动登录教务并同步数据，不用再手动点连接和同步",
-    "新增本地离线验证码识别（不联网、不上传、不加新权限），识别不准会自动换图重试",
-    "自动登录失败会回落到手动输入验证码，密码错误等非验证码问题立即停止",
-    "同步后照常提示未完成教学评估，可直接去一键评教"
+    "修复 0.9.0 自动登录时验证码识别一直失败的问题：更换为可用的 Tesseract 5 引擎，模型加载恢复正常",
+    "验证码本地离线识别（不联网、不上传、不加新权限），识别不准会自动换图重试",
+    "自动登录失败时提示具体原因，并回落到手动输入验证码",
+    "启动自动登录并同步、未评教提醒、出分通知、自动检查更新等原有功能保持不变"
   ],
   "minSupportedVersionCode": 1
 }
