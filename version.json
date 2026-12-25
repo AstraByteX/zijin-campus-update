@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "0.8.0",
-  "versionCode": 19,
+  "version": "0.8.1",
+  "versionCode": 20,
   "date": "2026-12-25",
-  "size": 15807565,
-  "sha256": "390cf9b53d556872908a420b0c4099f7cd9362b1b999393c7dc30a289fe527fa",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.8.0-arm64.apk",
+  "size": 15807561,
+  "sha256": "5c89299ae9933d7816c88db7b864cc9501887531175a65c5ba17f92d7dda5776",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.8.1-arm64.apk",
   "notes": [
-    "新增出分通知：同步发现新成绩或成绩变更时通知，点击直达成绩页（首次同步不打扰、同一批不重复提醒）",
-    "新增评教提醒与完成提示：同步时提示还有几门未评教，全部评完后提示可以查本学期成绩了",
-    "成绩页空态三态：未评教被锁 / 尚未录入 / 确实没有成绩，并给出对应操作按钮",
-    "修复本学期未出分提示：有历史成绩时顶部内联提示当前学期状态与快捷入口"
+    "教务连接成功后自动同步全部数据，不用再手动点「同步教务数据」",
+    "连接成功会提示「正在自动同步数据…」并展示同步结果",
+    "已有未过期缓存时连接成功也会强制刷新一次",
+    "修复连接成功后同步结果不立即出现的问题"
   ],
   "minSupportedVersionCode": 1
 }
