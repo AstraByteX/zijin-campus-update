@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "0.8.3",
-  "versionCode": 22,
+  "version": "0.9.0",
+  "versionCode": 23,
   "date": "2026-12-25",
-  "size": 15807565,
-  "sha256": "10cd1ff131a9c5d9ea4bf285efa60004c62b3fa787bc2f3c4657ce701e1ec150",
-  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.8.3-arm64.apk",
+  "size": 20555875,
+  "sha256": "afca2cd28bff41f8bfaf24369d8cc249cb885d348b21b6fc55dad425f219d49e",
+  "apk_url": "https://astrabytex.github.io/zijin-campus-update/apk/zijin-campus-0.9.0-arm64.apk",
   "notes": [
-    "同步数据时发现本学期还有未完成的教学评估，会自动弹窗提示",
-    "点「去教学评估」直接进入一键评教页，评完就能查本学期成绩",
-    "覆盖手动同步、连接教务后自动同步、启动自动刷新三种时机",
-    "无待评教或检测失败时不会误弹"
+    "启动后自动登录教务并同步数据，不用再手动点连接和同步",
+    "新增本地离线验证码识别（不联网、不上传、不加新权限），识别不准会自动换图重试",
+    "自动登录失败会回落到手动输入验证码，密码错误等非验证码问题立即停止",
+    "同步后照常提示未完成教学评估，可直接去一键评教"
   ],
   "minSupportedVersionCode": 1
 }
